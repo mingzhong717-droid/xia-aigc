@@ -10,7 +10,7 @@ export interface NewsItem {
 }
 
 // 快讯数据 - 由 scripts/fetch-news.mjs 自动更新
-// 最后更新时间: 2026-12-04 12:53:00 UTC
+// 最后更新时间: 2026-12-05 05:55:23 UTC
 export const news: NewsItem[] = [
   {
     id: "news-001",
